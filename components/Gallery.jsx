@@ -4,9 +4,9 @@ const Gallery = () => {
   const images = [
     { src: '/assets/2A7D5159-0FB6-40C9-91BB-59758098AC61.jpeg', alt: 'Modern Vanity', span: 'col-span-2 row-span-2' },
     { src: '/assets/5D10AB42-8A46-4B2A-B2D6-B6D3993150B9.jpeg', alt: 'Shower Detail', span: 'col-span-1 row-span-1' },
-    { src: '/assets/A96A7D8D-A98D-46D5-9819-3A033FCA1950.jpeg', alt: 'Tile Work', span: 'col-span-1 row-span-1' },
-    { src: '/assets/CC0384C6-C87B-48D8-A20D-2B1994625BA9.jpeg', alt: 'White Bathroom', span: 'col-span-1 row-span-2' },
-    { src: '/assets/3B2F5756-7F60-4BC9-AB2E-13B396475EC0 (1).jpeg', alt: 'Original Space', span: 'col-span-1 row-span-1' },
+    { src: '/assets/52649106-8A08-485C-BBFB-C062C5C2FD0E.jpeg', alt: 'Modern Bathroom Result', span: 'col-span-1 row-span-1' },
+    { src: '/assets/CC0384C6-C87B-48D8-A20D-2B1994625BA9.jpeg', alt: 'White Bathroom Design', span: 'col-span-1 row-span-2' },
+    { src: '/assets/2A7D5159-0FB6-40C9-91BB-59758098AC61.jpeg', alt: 'Elegant Vanity', span: 'col-span-1 row-span-1' },
     { src: '/assets/A5985DAC-DC37-4EC4-BBF3-1F6B2A35398D.jpeg', alt: 'Renovation Phase', span: 'col-span-2 row-span-1' },
   ];
 

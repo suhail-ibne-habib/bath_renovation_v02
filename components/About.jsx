@@ -96,7 +96,7 @@ export default function About() {
           
           <div className="about-image relative rounded-3xl overflow-hidden aspect-[4/5] lg:aspect-square w-full shadow-2xl">
             <Image 
-              src="/assets/A96A7D8D-A98D-46D5-9819-3A033FCA1950.jpeg" 
+              src="/assets/52649106-8A08-485C-BBFB-C062C5C2FD0E.jpeg" 
               alt="Badeværelsesrenovering København" 
               fill 
               className="object-cover"
